@@ -11,7 +11,7 @@ export class AddWatermark implements INodeType {
 	description: INodeTypeDescription = {
 		displayName: 'Add Watermark',
 		name: 'addWatermark',
-		icon: { light: 'file:../../icons/icon.svg', dark: 'file:../../icons/icon.svg' },
+		icon: { light: 'file:../../icons/light.svg', dark: 'file:../../icons/dark.svg' },
 		group: ['transform'],
 		version: 1,
 		description: 'Add text or image watermarks to PDF files using PDF API Hub',
