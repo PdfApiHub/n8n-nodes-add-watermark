@@ -1,37 +1,55 @@
 # n8n-nodes-add-watermark
 
-> Add text or image watermarks to PDF files using PDF API Hub
+[![NPM Version](https://img.shields.io/npm/v/n8n-nodes-add-watermark.svg)](https://www.npmjs.com/package/n8n-nodes-add-watermark)
+[![License](https://img.shields.io/npm/l/n8n-nodes-add-watermark.svg)](LICENSE.md)
 
-This is an [n8n](https://n8n.io/) community node. It lets you use **[PDF API Hub](https://pdfapihub.com)** in your n8n workflows.
+> Add text or image watermarks to PDF files — with tiling, opacity, rotation, and position control.
 
-## Prerequisites
+This is an [n8n](https://n8n.io/) community node powered by **[PDF API Hub](https://pdfapihub.com)**.
 
-- **n8n** v1.0.0 or later
-- A **PDF API Hub** API key — [get one free](https://pdfapihub.com)
+---
 
-## Installation
+## 🚀 Install
 
-1. Go to **Settings → Community Nodes**
-2. Select **Install a community node**
-3. Enter `n8n-nodes-add-watermark`
-4. Agree to the risks and click **Install**
+1. Go to **Settings → Community Nodes** in n8n
+2. Enter `n8n-nodes-add-watermark`
+3. Click **Install**
 
-## Operations
+## 🔑 Setup
 
-- **Add Watermark** — Add text or image watermarks to PDF files using PDF API Hub
+Sign up at [pdfapihub.com](https://pdfapihub.com) → copy your API key → add to n8n credentials.
 
-## Credentials
+---
 
-You need a PDF API Hub API key to use this node:
+## ✨ Features
 
-1. Sign up at [pdfapihub.com](https://pdfapihub.com)
-2. Copy your API key from the dashboard
-3. In n8n, create new **PDF API Hub API** credentials and paste your key
+| Parameter | Description |
+|-----------|-------------|
+| **Input Type** | URL, Base64, or Binary file |
+| **Watermark Text** | Any text (e.g. CONFIDENTIAL, DRAFT) |
+| **Opacity** | 0 (invisible) to 1 (fully opaque) — default 0.15 for subtle |
+| **Angle** | Rotation in degrees (0 = horizontal, 30 = diagonal) |
+| **Position** | Center, Top/Bottom Left/Right/Center |
+| **Mode** | **Single** (one watermark) or **Tiled** (repeat across entire page) |
+| **Output Format** | Binary File, URL, Base64, or Both |
 
-## Resources
+### Advanced Options
 
-- [PDF API Hub Documentation](https://pdfapihub.com/docs)
-- [n8n Community Nodes Documentation](https://docs.n8n.io/integrations/community-nodes/)
+| Option | Description |
+|--------|-------------|
+| **Text Color** | Hex color for text watermarks |
+| **Font Size** | Custom size in points (0 = auto) |
+| **Watermark Image URL** | Use a logo/image instead of text (PNG transparency supported) |
+| **Watermark Image Base64** | Alternative to URL for image watermarks |
+
+---
+
+## 💡 Use Cases
+
+- **Draft protection** — stamp "DRAFT" on documents before review
+- **Branding** — add company logo watermark to all PDFs
+- **Confidentiality** — mark sensitive documents as CONFIDENTIAL
+- **Copyright** — tile copyright text across documents
 
 ## License
 
